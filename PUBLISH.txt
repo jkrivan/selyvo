@@ -1,0 +1,19 @@
+SELYVO homepage: the whole website without its media folder (30 Nov 2026, 21:55)
+
+This zip has every file of the website except the folder media/ (the films and pictures). It fits the complete media
+folder sent at 21:29 (selyvo-media-complete-part1-of-2.zip and part2-of-2.zip, 343 files) exactly.
+
+1. Unpack this zip into an empty folder. You get selyvo-site/ (index.html, assets/, the language folders cz/ … no/,
+   robots.txt, sitemap.xml …) and, beside it, PUBLISH.txt, README.txt, SEO-FILES.txt, SHA256SUMS.txt, serve-locally.py.
+2. Put the complete media folder into selyvo-site/, next to index.html: selyvo-site/media/ with its 343 files
+   (the files of both media zips together in that one folder).
+3. Check (optional): in the folder that holds selyvo-site/
+     Linux: sha256sum -c SHA256SUMS.txt      macOS: shasum -a 256 -c SHA256SUMS.txt
+   Every line should end in OK (492 files: 149 here and the 343 media files).
+4. Try it on your computer (optional): python3 serve-locally.py   then open http://localhost:8080/
+5. Publish the CONTENTS of selyvo-site/ to the web server's root, replacing what is there (keep only files that are
+   not part of the website, e.g. a search console's verification file). index.html must be at the root:
+   https://selyvo.com/index.html, https://selyvo.com/media/…, https://selyvo.com/assets/…, https://selyvo.com/cz/ …
+
+The French Stock film (sent at 21:32) is left out of this zip, so that the zip and the 343-file media folder fit each
+other; French visitors see the English Stock film until the next update brings it again.
